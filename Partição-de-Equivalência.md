@@ -6,6 +6,8 @@ Agora vamos falar sobre a primeira técnica que este treinamento irá abordar:
 
 > **Esta técnica tem como objetivo particionar as entradas do meu teste em grupos com resultados equivalentes tendo como principal benefício a redução dos ciclos de validação.**
 
+![Partição de Equivalência](https://github.com/commiteisoftware/tecnicas-de-testes/wiki/imgs/particao_equivalencia.jpg)
+
 Exemplo:
 
 > A venda de bebidas alcóolicas somente é permitida para as pessoas maiores de 18 anos.
