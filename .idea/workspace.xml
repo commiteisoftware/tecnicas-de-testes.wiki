@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="60ebb9c8-7249-4b1c-b9b1-bcdeb3f5df0d" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/5.1.2.-Correcao-do-Exercicio.md" beforeDir="false" afterPath="$PROJECT_DIR$/5.1.2.-Correcao-do-Exercicio.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/5.1.-Particao_de_Equivalencia.md" beforeDir="false" afterPath="$PROJECT_DIR$/5.1.-Particao_de_Equivalencia.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/5.2.-Analise_de_valor_limite.md" beforeDir="false" afterPath="$PROJECT_DIR$/5.2.-Analise_de_valor_limite.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
