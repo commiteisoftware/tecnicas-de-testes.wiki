@@ -17,3 +17,4 @@ Você está na página inicial do treinamento, onde estão localizados todos os 
       - 5.1.2. [Correção do Exercício](5.1.2.-Correcao-do-Exercicio)<br>
    - 5.2. [Análise de valor limite](5.2.-Analise_de_valor_limite)<br>
       - 5.2.1. [Exercício](5.2.1.-Exercicio)<br>
+      - 5.2.2. [Correção do Exercício](5.2.2.-Correcao-do-Exercicio)<br>
