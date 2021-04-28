@@ -14,6 +14,6 @@ Você está na página inicial do treinamento, onde estão localizados todos os 
 5. [Técnicas de caixa preta](5.-Tecnicas_de_caixa_preta)<br>
    5.1. [Partição de equivalência](5.1.-Particao_de_Equivalencia)<br>
       5.1.1. [Exercício](5.1.1.-Exercicio)<br>
-      5.1.2. [Correção do Exercício](5.1.2.-Correcao-do-Exercicio)
+      5.1.2. [Correção do Exercício](5.1.2.-Correcao-do-Exercicio)<br>
    5.2. [Análise de valor limite](5.2.-Analise_de_valor_limite)<br>
       5.2.1. [Exercício](5.2.1.-Exercicio)<br>
